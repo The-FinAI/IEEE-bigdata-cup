@@ -126,8 +126,8 @@ CyberChair](https://wi-lab.com/cyberchair/2026/bigdata26/scripts/submit.php?suba
 - Task 1 Working Notes must cite [FinChain, ACL 2026](https://aclanthology.org/2026.acl-long.662/), using the complete official BibTeX displayed in the [homepage citation block](https://the-finai.github.io/IEEE-bigdata-cup/#paper-references), with a copy button and [downloadable .bib file](https://the-finai.github.io/IEEE-bigdata-cup/references/finchain.bib). The displayed and copied text comes from the same `public/references/finchain.bib` file.
 - All Working Notes must cite the FinReason Cup overview and the overview for every task entered. Multi-task papers cite the Cup overview once plus all applicable task overviews; Task 1 also requires FinChain; Tasks 2 and 3 require Herculean; Task 3 additionally requires FinAuditing (published SIGIR 2026 version). The homepage provides copy buttons and canonical downloads for `public/references/finchain.bib`, `public/references/herculean.bib`, and `public/references/finauditing.bib`. The [homepage citation guidance](https://the-finai.github.io/IEEE-bigdata-cup/#paper-references) provides four provisional organizer BibTeX entries with copy buttons, individual downloads, and a [combined .bib download](https://the-finai.github.io/IEEE-bigdata-cup/references/finreason2026-overviews.bib). The Cup, Task 1 and Task 3 entries include proposed author names and order. The Task 2 author field remains `{{Pending}}` until its task lead confirms it. Refresh the entries before final paper submission; citation keys remain stable.
 - Working Notes deadline: 2 November 2026, 23:59 Anywhere on Earth
-- Paper review feedback and organizer acceptance decisions: 9 November 2026
-- Camera-ready deadline for accepted papers: 16 November 2026, 23:59 Anywhere on Earth
+- Review feedback and paper-status updates (planned): 13 November 2026
+- Camera-ready deadline for accepted papers: 19 November 2026, 23:59 Anywhere on Earth
 
 CyberChair accepts Working Notes until 2 November 2026, 23:59 AoE, with up to
 10 pages including references. Task 2 adds live-trading rounds on 19–23 October; its final action is due on 23 October at 15:25 New York time.
@@ -269,8 +269,8 @@ submission links and records their current availability.
 | Verified final results | **27 October 2026** |
 | Task 2 additional live-trading rounds | **19–23 October 2026; final action 23 October, 15:25 New York time** |
 | Team Working Notes through CyberChair SC03, up to 10 pages including references | **2 November 2026, 23:59 AoE** |
-| Paper review feedback and organizer acceptance decisions | **9 November 2026** |
-| Camera-ready papers | **16 November 2026, 23:59 AoE** |
+| Review feedback and paper-status updates (planned) | **13 November 2026** |
+| Camera-ready papers | **19 November 2026, 23:59 AoE** |
 | Organizer overview due to the conference | **20 November 2026** |
 | Winning teams announced (awards) | **25 November 2026** |
 | IEEE Big Data 2026, Phoenix, Arizona | **14–17 December 2026** |

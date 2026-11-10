@@ -216,9 +216,9 @@ export function SubmissionGuide({
           <a href={ieeeTemplate}>IEEE two-column conference template</a>. The FinReason Cup requirement is
           no more than ten pages total, including references. Working Notes are due by 2 November 2026
           at 23:59 Anywhere on Earth; final competition predictions are due earlier, on 25 October 2026
-          at 23:59 Anywhere on Earth. Follow the organizer schedule updated on 18 October if CyberChair
-          displays a different date. Paper feedback and organizer acceptance decisions are scheduled
-          for 9 November; camera-ready papers are due on 16 November 2026 at 23:59 Anywhere on Earth.
+          at 23:59 Anywhere on Earth. Follow the organizer schedule updated on 10 November if CyberChair
+          displays a different date. Review feedback and paper-status updates are planned
+          for 13 November; camera-ready papers are due on 19 November 2026 at 23:59 Anywhere on Earth.
           Keep author names and affiliations in the PDF, following the conference&apos;s single-blind review policy.
           Task 1 Working Notes must cite the FinReason Cup overview, the Task 1 overview, and the FinChain benchmark paper.
           Include the overviews for any other tasks you enter; see the{" "}

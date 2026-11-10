@@ -63,14 +63,14 @@ const launchItems = [
   },
   {
     state: "scheduled",
-    label: "Review feedback + acceptance",
-    date: "9 NOV",
-    detail: "The organizers return paper feedback and acceptance decisions.",
+    label: "Review feedback and paper status",
+    date: "13 NOV",
+    detail: "Review feedback and paper-status updates are planned for 13 November. Reviews are still in progress; not receiving a notification does not mean rejection.",
   },
   {
     state: "scheduled",
     label: "Camera-ready papers due",
-    date: "16 NOV · 23:59 AOE",
+    date: "19 NOV · 23:59 AOE",
     detail: "Accepted teams submit their revised, camera-ready papers.",
   },
   {
@@ -134,12 +134,12 @@ const faqs = [
   {
     question: "Is the Working Notes submission open, and which deadlines apply?",
     answer:
-      "Working Notes submission is open through CyberChair SC03, with a deadline of 2 November 2026, 23:59 Anywhere on Earth. Papers may be up to 10 pages including references. The competition submission deadline is 25 October, 23:59 AoE. Task 2 adds live-trading rounds on 19–23 October with a final action deadline of 23 October, 15:25 New York time; per-round deadlines still apply. Camera-ready papers are due on 16 November, 23:59 AoE. These dates replace the previously published combined 15 November cutoff.",
+      "Initial Working Notes submissions closed on 2 November 2026, 23:59 Anywhere on Earth. Papers may be up to 10 pages including references. Review feedback and paper-status updates are planned for 13 November. The camera-ready deadline is extended to 19 November, 23:59 AoE. The competition submission deadline remains 25 October, 23:59 AoE; Task 2 actions had to meet their earlier per-round deadlines, with the final action due on 23 October at 15:25 New York time.",
   },
   {
     question: "Does submitting a challenge paper guarantee publication?",
     answer:
-      "No. The organizers review the Working Notes and decide paper acceptance, with feedback and decisions scheduled for 9 November. Selected accepted papers may be included in the conference proceedings, subject to conference publication, camera-ready, registration, and presentation requirements. Participation, ranking, or a certificate does not guarantee paper acceptance or proceedings publication.",
+      "No. The organizers review the Working Notes and decide paper acceptance. Review feedback and paper-status updates are planned for 13 November following a delay in reviewing. Not receiving a notification does not mean rejection. Selected accepted papers may be included in the conference proceedings, subject to conference publication, camera-ready, registration, and presentation requirements. Participation, ranking, or a certificate does not guarantee paper acceptance or proceedings publication.",
   },
   {
     question: "Can a team enter more than one task?",
@@ -339,7 +339,7 @@ export default function Home() {
           <ol className={styles.schedule}>
             {launchItems.map((item, index) => <li className={index === 0 || index === 2 ? styles.scheduleKey : undefined} key={item.label}><span className={styles.scheduleDate}>{item.date}</span><div><h3>{item.label}</h3><p>{item.detail}</p></div></li>)}
           </ol>
-          <p className={styles.scheduleNote}>The Task 1 and Task 3 Test cutoff is 25 October, 23:59 AoE (26 October, 11:59 UTC). Task 2 adds live-trading rounds on 19–23 October, with its final action due on 23 October at 15:25 New York time; per-round deadlines still apply. Working Notes submission is open through CyberChair SC03 until 2 November 2026, 23:59 AoE.</p>
+          <p className={styles.scheduleNote}>Review schedule updated on 10 November: feedback and paper-status updates are planned for 13 November; camera-ready papers are due 19 November, 23:59 AoE. Initial Working Notes submissions closed on 2 November, 23:59 AoE. The organizer overview deadline remains 20 November.</p>
         </section>
 
         <section className={`${styles.container} ${styles.section} ${styles.divider}`} id="interest" aria-labelledby="papers-title">

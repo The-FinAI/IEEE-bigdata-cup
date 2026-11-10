@@ -37,7 +37,7 @@ export function LaunchStatus() {
       <div className={styles.submissionPanel}>
         <div className={styles.panelHeading}>
           <h3>Working Notes submission</h3>
-          <span className={styles.status}>SC03 OPEN</span>
+          <span className={styles.status}>UNDER REVIEW</span>
         </div>
         <p className={styles.introduction}>
           Teams seeking final ranking and awards must submit a challenge paper
@@ -66,12 +66,12 @@ export function LaunchStatus() {
             <span>23:59 AoE</span>
           </div>
           <div>
-            <span>Feedback and acceptance</span>
-            <strong>9 November 2026</strong>
+            <span>Review feedback and paper status</span>
+            <strong>13 November 2026</strong>
           </div>
           <div>
             <span>Camera-ready</span>
-            <strong>16 November 2026</strong>
+            <strong>19 November 2026</strong>
             <span>23:59 AoE</span>
           </div>
         </div>

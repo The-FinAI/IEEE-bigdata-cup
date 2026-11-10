@@ -220,9 +220,9 @@ export function SubmissionGuide({
           <a href="https://wi-lab.com/cyberchair/2026/bigdata26/scripts/submit.php?subarea=SC03">CyberChair SC03</a>{" "}
           by 2 November 2026, 23:59 Anywhere on Earth, using the{" "}
           <a href="https://www.ieee.org/conferences/publishing/templates.html">IEEE two-column conference template</a>{" "}
-          and no more than ten pages total, including references. Paper feedback and organizer
-          acceptance decisions are scheduled for 9 November; camera-ready papers are due on
-          16 November 2026, 23:59 Anywhere on Earth.
+          and no more than ten pages total, including references. Review feedback and
+          paper-status updates are planned for 13 November; camera-ready papers are due on
+          19 November 2026, 23:59 Anywhere on Earth.
           Working Notes must cite the FinReason Cup overview and the Task 3 overview,
           plus the overviews for any other tasks you enter. See the{" "}
           <a href={`${basePath}/#paper-references`}>required references and BibTeX</a>.

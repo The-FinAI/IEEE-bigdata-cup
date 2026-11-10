@@ -246,9 +246,10 @@ export default function TermsPage() {
             (a challenge paper) of up to 10 pages total, including references,
             in the IEEE two-column conference format through CyberChair SC03 by
             2 November 2026, 23:59 Anywhere on Earth. The organizers review the
-            papers and decide acceptance, with feedback and decisions scheduled
-            for 9 November. Accepted teams must submit camera-ready papers by
-            16 November 2026, 23:59 Anywhere on Earth.
+            papers and decide acceptance. Review feedback and paper-status updates
+            are planned for 13 November following a delay in reviewing. Not receiving
+            a notification does not mean rejection. Accepted teams must submit camera-ready papers by
+            19 November 2026, 23:59 Anywhere on Earth.
           </p>
           <p>
             Selected accepted papers may be included in the conference

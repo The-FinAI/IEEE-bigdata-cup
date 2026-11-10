@@ -6,10 +6,11 @@ export function PaperReminder() {
   const contactsReady = config.siteMode === "final" && config.testSpace.state === "ready" &&
     config.developmentSpace.state === "ready" && config.testSpace.url && config.developmentSpace.url;
   return (
-    <aside className="paper-reminder" aria-label="Working Notes deadline reminder">
+    <aside className="paper-reminder" aria-label="Working Notes schedule update">
       <p>
-        <strong>Submitted a system? Working Notes are due 2 November 2026, 23:59 AoE.</strong>{" "}
-        Submit through{" "}
+        <strong>Review schedule updated 10 November: feedback and paper-status updates are planned for 13 November.</strong>{" "}
+        Reviewing is taking longer than planned. Not receiving a notification does not mean rejection.
+        Camera-ready papers are now due 19 November 2026, 23:59 AoE, through{" "}
         <a href="https://wi-lab.com/cyberchair/2026/bigdata26/scripts/submit.php?subarea=SC03">CyberChair SC03</a>.{" "}
         <Link href="/#interest">Paper instructions</Link> · <Link href="/#paper-references">BibTeX</Link>
       </p>
