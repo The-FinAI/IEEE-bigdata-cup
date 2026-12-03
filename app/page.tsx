@@ -252,6 +252,12 @@ export default function Home() {
         </section>
 
         <div className={styles.container}>
+          <aside id="paper-awards" className={styles.notice} aria-labelledby="paper-awards-heading">
+            <h2 id="paper-awards-heading" className={styles.noticeLabel}>FinReason Cup 2026 Paper Awards</h2>
+            <p><strong>Best Paper</strong> · Sader (SC03219)</p>
+            <p><strong>Outstanding Paper</strong> · TEMPO (SC03225) and Polymanes (SC03218)</p>
+            <p>Congratulations to the award recipients, and thank you to everyone who participated in the Cup.</p>
+          </aside>
           {task3Ready ? (
             <aside className={styles.notice} aria-label="Task 3 test revisions">
               <span className={styles.noticeLabel}>Task 3 Test is uncapped <span>29 Sep 2026</span></span>
