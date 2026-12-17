@@ -78,28 +78,17 @@ test("the combined overviews file matches each standalone entry", async () => {
   }
 });
 
-test("the page names exactly the tasks whose authors are still pending", async () => {
-  // The card label is derived from the file -- it flips on
-  // bibtex.includes("{{Pending}}") -- but the sentence above it is prose, and
-  // prose does not follow a file. Filling in Task 3's authors left the page
-  // telling participants that Task 3 was still pending.
-  const page = await readFile(new URL("out/index.html", root), "utf8");
-  const pending = [];
-  for (const name of await bibFiles()) {
-    if (!name.startsWith("finreason2026") || name.endsWith("overviews.bib")) continue;
-    const task = name.match(/task(\d)/)?.[1];
-    if (task && (await read(name)).includes("{{Pending}}")) pending.push(task);
+test("all four overviews list authors and Task 2 follows the SC03235 submission order", async () => {
+  const combined = entries(await read("finreason2026-overviews.bib"));
+  assert.equal(Object.keys(combined).length, 4);
+  for (const body of Object.values(combined)) {
+    assert.match(body, /author\s*=\s*\{[^{}]+ and [^{}]+\}/);
   }
-  const sentence = page.match(/[^.<>]*uses? <code>Pending<\/code>[^.]*\./)?.[0] ?? "";
-  assert.notEqual(sentence, "", "the page no longer says which authors are pending");
-  for (const task of ["1", "2", "3"]) {
-    const named = new RegExp(`Task ${task}`).test(sentence);
-    assert.equal(
-      named,
-      pending.includes(task),
-      pending.includes(task)
-        ? `Task ${task} still has {{Pending}} authors but the page omits it`
-        : `Task ${task}'s authors are filled in but the page still calls them pending`,
-    );
+  const authors = "Jiang, Yuechen and Cao, Yupeng and Wang, Yan and Qian, Lingfei and Peng, Xueqing and Xie, Zhuohan and Chen, Yankai and Liu, Xue (Steve)";
+  assert.ok(combined.finreason2026task2overview.includes(`author = {${authors}}`));
+  for (const path of ["", "task1/", "task2/", "task3/", "terms/"]) {
+    const page = await readFile(new URL(`out/${path}index.html`, root), "utf8");
+    assert.doesNotMatch(page, /authors pending|authors await confirmation|author list pending|\{\{Pending\}\}|<code>Pending<\/code>/i);
+    if (!path) assert.ok(page.includes(authors), "the homepage must show the Task 2 authors in order");
   }
 });

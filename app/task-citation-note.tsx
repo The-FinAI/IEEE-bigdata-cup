@@ -11,7 +11,7 @@ export function TaskCitationNote({ task }: { task: 1 | 2 | 3 }) {
         {task === 3 && " Also cite the Herculean and FinAuditing benchmark papers."}
         {" "}If you participate in other tasks, include their overviews as well.
         {" "}<Link href="/#paper-references">Copy or download the required BibTeX</Link>.
-        {" "}Cup, Task 1, and Task 3 author lists are provided; Task 2 authors await confirmation. Refresh the entries before your final paper submission.
+        {" "}All four overview entries include author lists. Publication details are provisional.
       </p>
     </aside>
   );

@@ -239,7 +239,7 @@ export default function TermsPage() {
             Task 2 and Task 3 papers must also cite <a href="https://arxiv.org/abs/2605.14355">Herculean</a>.
             Task 3 papers must additionally cite <a href="https://doi.org/10.1145/3805712.3808578">FinAuditing (SIGIR 2026)</a>.
             Copy or download the BibTeX from the <Link href="/#paper-references">citation guidance</Link>.
-            The Cup, Task 1, and Task 3 entries include proposed author lists; Task 2 authors await confirmation. Refresh these provisional entries before final paper submission.
+            All four overview entries include author lists. Publication details are provisional.
           </p>
           <p>
             Teams seeking final ranking and awards must submit Working Notes

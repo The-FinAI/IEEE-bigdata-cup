@@ -173,11 +173,8 @@ export function PaperReferences() {
           <a href={`${basePath}/references/finreason2026-overviews.bib`} download>Download all four .bib entries</a>
         </div>
         <p className={styles.resourceNote}>
-          These organizer-supplied BibTeX entries are provisional. The manuscripts are in preparation;
-          The Cup and Task 1 entries include proposed author names and order.
-          The Task 2 author list still uses <code>Pending</code> until its task lead confirms it.
-          Publication details are not yet assigned.
-          Use these citation keys now and refresh the entries here before submitting your final paper.
+          All four overview entries include author lists. Publication details are provisional.
+          You can refresh the entries without changing your citation keys.
         </p>
         <div className={styles.overviewList}>
           {overviewCitations.map((entry) => (
@@ -186,7 +183,7 @@ export function PaperReferences() {
               <BibtexCitation
                 bibtex={entry.bibtex}
                 downloadUrl={`${basePath}/references/${entry.file}`}
-                label={entry.bibtex.includes("{{Pending}}") ? "Provisional overview BibTeX · Authors pending" : "Provisional overview BibTeX · Proposed authors"}
+                label="Provisional overview BibTeX"
                 citationName={entry.name}
               />
             </details>
